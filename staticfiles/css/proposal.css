@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, purple, pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.container {
+    max-width: 600px;
+    text-align: center;
+    padding: 45px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(255,192,203,0.5);
+}
+
+.heart {
+    font-size: 55px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+h1 {
+    margin: 20px 0;
+}
+
+.text {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.question {
+    margin-top: 25px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 8px;
+}
+
+.yes {
+    background: pink;
+    color: purple;
+}
+
+.no {
+    background: rgba(255,255,255,0.3);
+    color: white;
+}
+
+#response {
+    margin-top: 25px;
+    font-size: 16px;
+}

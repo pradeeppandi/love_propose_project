@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, purple, pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.container {
+    text-align: center;
+}
+
+.subtitle {
+    margin-top: -10px;
+    font-size: 14px;
+}
+
+.members {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.member {
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(255,192,203,0.6);
+}
+
+.msg {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+    background: pink;
+    color: purple;
+    font-weight: bold;
+    cursor: pointer;
+}

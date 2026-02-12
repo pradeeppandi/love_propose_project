@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, purple, pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.container {
+    max-width: 600px;
+    text-align: center;
+    padding: 40px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(255,192,203,0.4);
+}
+
+h1 {
+    margin-bottom: 25px;
+}
+
+.text {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.highlight {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.extra {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 20px;
+    background: pink;
+    color: purple;
+    font-weight: bold;
+    cursor: pointer;
+}

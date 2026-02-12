@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Promise 💜</title>
+    <link rel="stylesheet" href="/static/css/proposal.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">💜</div>
+
+    <h1>From this moment…</h1>
+
+    <p class="text">
+        I don’t want to promise a perfect life.
+    </p>
+
+    <p class="text">
+        But I promise honesty, respect,
+        laughter, patience,
+        and a hand that won’t let go.
+    </p>
+
+    <p class="text">
+        You’ve been strong on your own for so long.
+        If you allow me…
+        I would love to walk beside you.
+    </p>
+
+    <p class="question">
+        Will you choose me,
+        as I choose you? 💍
+    </p>
+
+    <div class="buttons">
+        <button class="yes" onclick="yesAnswer()">Yes 💗</button>
+        <button class="no" onclick="noAnswer()">Let me think 💜</button>
+    </div>
+
+    <p id="response"></p>
+</div>
+
+<script>
+function yesAnswer() {
+    document.getElementById("response").innerHTML =
+        "You just made my heart the happiest 💖<br>I promise to choose you every day.";
+}
+
+function noAnswer() {
+    document.getElementById("response").innerHTML =
+        "Take your time 💜<br>I’ll be right here, always.";
+}
+</script>
+
+</body>
+</html>

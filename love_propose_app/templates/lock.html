@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unlock My Heart</title>
+    <link rel="stylesheet" href="/static/css/lock.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h2>Only you can open this 💜</h2>
+
+    <input type="number" id="year" placeholder="Enter Birth Year">
+    <button onclick="unlockHeart()">Unlock My Heart 💗</button>
+
+    <p id="msg"></p>
+</div>
+
+<script>
+function unlockHeart() {
+    const year = document.getElementById("year").value;
+
+    fetch("/unlock/", {
+        method: "POST",
+        headers: {
+            "X-CSRFToken": "{{ csrf_token }}",
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+        body: "year=" + year
+    })
+    .then(res => res.json())
+    .then(data => {
+        const msg = document.getElementById("msg");
+        if (data.status === "success") {
+            msg.innerHTML = "Welcome to my heart 💖";
+            setTimeout(() => {
+                window.location.href = "/bts/";
+            }, 1500);
+        } else {
+            msg.innerHTML = "Oops… only my soulmate knows this 🥺💜";
+            msg.style.color = "pink";
+        }
+    });
+}
+</script>
+
+</body>
+</html>
